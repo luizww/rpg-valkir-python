@@ -1,11 +1,20 @@
-# Valkir: RPG de Terminal
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="78" alt="Python">
+</p>
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Genre](https://img.shields.io/badge/gênero-RPG%20de%20terminal-7B2CBF)
+<h1 align="center">Valkir: RPG de Terminal</h1>
 
-RPG textual desenvolvido em Python e ambientado na vila de **Valkir**, no reino
-de Valdoria. O jogador escolhe uma classe, equipa um item e toma decisões para
-enfrentar a criatura que ameaça a vila.
+<p align="center">
+  Uma aventura textual ambientada no reino de Valdoria.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/gênero-RPG%20de%20terminal-7B2CBF" alt="RPG de terminal">
+</p>
+
+O jogador escolhe uma classe, equipa um item e toma decisões para enfrentar a
+criatura que ameaça a vila de **Valkir**.
 
 ## Funcionalidades
 
