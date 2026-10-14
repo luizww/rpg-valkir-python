@@ -54,6 +54,10 @@ Este projeto começou como um dos meus primeiros códigos maiores em Python.
 Durante sua evolução, pratiquei condicionais, laços, funções, dicionários,
 validação de entradas e separação de responsabilidades.
 
+## Na coleção de projetos
+
+Este projeto também está integrado ao [python-fundamentos](https://github.com/luizww/python-fundamentos/tree/main/projetos/rpg_valkir), junto dos meus outros estudos e aplicações em Python. Este repositório conserva seu histórico e pode ser executado de forma independente.
+
 ## Autor
 
 Desenvolvido por [Luiz Othávio](https://github.com/luizww).
